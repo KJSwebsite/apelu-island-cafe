@@ -2,7 +2,7 @@
 
 Plain HTML, CSS and JavaScript. No build step, no paid services.
 
-Phone version: all files sit together, with no folders. Colours are at the top of `styles.css`; hours and social links are in `site-config.js`.
+Phone version: all files sit together, with no folders. Colours are at the top of `styles.css`; hours and social links are  in `site-config.js`.
 
 ## Publish with GitHub Pages
 1. Create a free account at github.com and verify your email.
