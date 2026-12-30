@@ -1,91 +1,254 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apelu Island Cafe | Polynesian-inspired coffee shop in Norfolk, VA</title>
-<meta name="description" content="A Polynesian-inspired cafe with Samoan influences in Norfolk, VA. Specialty coffee, tropical drinks, teas, pastries and breakfast on E Little Creek Road.">
-<meta name="theme-color" content="#0E261D">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Apelu Island Cafe">
-<meta property="og:title" content="Apelu Island Cafe | Polynesian-inspired coffee shop in Norfolk, VA">
-<meta property="og:description" content="A Polynesian-inspired cafe with Samoan influences in Norfolk, VA. Specialty coffee, tropical drinks, teas, pastries and breakfast on E Little Creek Road.">
-<!-- After publishing, replace YOUR-SITE-URL and remove the comment marks:
-<link rel="canonical" href="https://YOUR-SITE-URL/">
-<meta property="og:url" content="https://YOUR-SITE-URL/">
-<meta property="og:image" content="https://YOUR-SITE-URL/social-share.png">
--->
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="lora.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add("js")</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CafeOrCoffeeShop", "name": "Apelu Island Cafe", "telephone": "+17573386125", "email": "apeluisland@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "1710 E Little Creek Road #104", "addressLocality": "Norfolk", "addressRegion": "VA", "postalCode": "23518", "addressCountry": "US"}}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apelu Island Cafe | Coffee and Tropical Drinks in Norfolk, VA</title>
+  <meta name="description" content="Apelu Island Cafe in Norfolk, Virginia serves specialty coffee, tropical drinks, teas, pastries and breakfast with Samoan and Polynesian influences.">
+  <meta name="theme-color" content="#16352b">
+
+  <!-- Used when the page is shared on social media -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Apelu Island Cafe">
+  <meta property="og:title" content="Apelu Island Cafe | Coffee and Tropical Drinks in Norfolk, VA">
+  <meta property="og:description" content="Apelu Island Cafe in Norfolk, Virginia serves specialty coffee, tropical drinks, teas, pastries and breakfast with Samoan and Polynesian influences.">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cardo-regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+
+  <!-- Business details for Google. Keep these matching the Visit us page. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Apelu Island Cafe",
+    "description": "Cafe in Norfolk, Virginia with Samoan and Polynesian influences, serving specialty coffee, tropical drinks, teas, pastries and breakfast.",
+    "telephone": "+1-757-338-6125",
+    "email": "apeluisland@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1710 E Little Creek Road #104",
+      "addressLocality": "Norfolk",
+      "addressRegion": "VA",
+      "postalCode": "23518",
+      "addressCountry": "US"
+    }
+  }
+  </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html"><img src="favicon.svg" alt="" width="40" height="40">Apelu Island Cafe</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-  </div>
-</header>
-<main id="main">
-<section class="hero on-dark">
-  <img class="leaf bottom-left" src="palm-frond.svg" alt="">
-  <div class="wrap">
-    <div>
-      <h1>Talofa, and welcome in.</h1>
-      <p class="lead">A Polynesian-inspired cafe with Samoan roots of influence, pouring coffee and tropical drinks on E Little Creek Road in Norfolk.</p>
-      <div class="actions"><a class="button" href="menu.html">View the menu</a><a class="button ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Apelu+Island+Cafe%2C+1710+E+Little+Creek+Road+%23104%2C+Norfolk%2C+VA+23518">Get directions</a></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER: the same on every page -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><img src="assets/images/favicon.svg" alt="" width="40" height="40">Apelu Island Cafe</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="visit.html">Visit us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Apelu+Island+Cafe%2C+1710+E+Little+Creek+Road+%23104%2C+Norfolk%2C+VA+23518" target="_blank" rel="noopener">Get directions</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="arch"><img src="hero-island-evening.svg" alt="Illustration of palm trees beside the ocean at sunset" width="800" height="1000" fetchpriority="high"></div>
-  </div>
-</section>
-<div class="band" aria-hidden="true"></div>
-<section class="section"><div class="wrap split">
-  <div>
-    <h2>A little island time in Norfolk</h2>
-    <p class="lead">&ldquo;Talofa&rdquo; is how you say hello in Samoan, and it is the feeling we want at the door.</p>
-    <p>Apelu Island Cafe brings specialty coffee, tropical drinks, teas, pastries and breakfast together in a space inspired by Polynesia and the culture of Samoa. Stop in for a quick cup on the way to work, or pull up a chair and stay a while.</p>
-    <p><a href="about.html">Read about our inspiration</a></p>
-  </div>
-  <img src="island-atmosphere.svg" alt="Illustration of palm trees on a sandy shore" width="1200" height="800" class="frame wide" loading="lazy" decoding="async">
-</div></section>
-<section class="section" style="background:var(--paper)"><div class="wrap">
-  <div class="section-head"><div><h2>From the menu</h2><p>Featured items will be named once the official menu is in.</p></div><a class="button ghost" href="menu.html">See the full menu</a></div>
-  <ul class="featured"><li><img src="specialty-latte.svg" alt="Illustration of a latte with heart-shaped foam art" width="800" height="800" loading="lazy" decoding="async"><h3>Featured latte</h3><p>Price: $&mdash;</p></li><li><img src="tropical-energy.svg" alt="Illustration of a layered orange and red iced drink" width="800" height="800" loading="lazy" decoding="async"><h3>Featured tropical drink</h3><p>Price: $&mdash;</p></li><li><img src="pastry.svg" alt="Illustration of a croissant on a plate" width="800" height="800" loading="lazy" decoding="async"><h3>Featured pastry</h3><p>Price: $&mdash;</p></li><li><img src="breakfast.svg" alt="Illustration of a plate with egg on toast and sliced tomato" width="800" height="800" loading="lazy" decoding="async"><h3>Featured breakfast</h3><p>Price: $&mdash;</p></li></ul>
-</div></section>
-<section class="section"><div class="wrap">
-  <div class="section-head"><h2>Take a look around</h2><a class="button ghost" href="gallery.html">Open the gallery</a></div>
-  <div class="mosaic"><img src="cafe-interior.svg" alt="Illustration of a cafe room with arched windows, hanging lamps and tables" width="1200" height="800" loading="lazy" decoding="async"><img src="coffee-latte.svg" alt="Illustration of a latte seen from above" width="800" height="800" loading="lazy" decoding="async"></div>
-</div></section>
-<section class="section on-dark" id="visit"><div class="wrap visit">
-  <div>
-    <h2>Visit us</h2>
-    <address>1710 E Little Creek Road #104<br>Norfolk, VA 23518</address>
-    <p><a href="tel:+17573386125">(757) 338-6125</a><br><a href="mailto:apeluisland@gmail.com">apeluisland@gmail.com</a></p>
-    <div class="actions"><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Apelu+Island+Cafe%2C+1710+E+Little+Creek+Road+%23104%2C+Norfolk%2C+VA+23518">Get directions</a><a class="button ghost" href="tel:+17573386125">Call the cafe</a></div>
-  </div>
-  <div><h3>Hours</h3><table class="hours"><caption class="skip">Business hours</caption><tbody data-hours><tr data-day="Monday"><th scope="row">Monday</th><td>Hours coming soon</td></tr><tr data-day="Tuesday"><th scope="row">Tuesday</th><td>Hours coming soon</td></tr><tr data-day="Wednesday"><th scope="row">Wednesday</th><td>Hours coming soon</td></tr><tr data-day="Thursday"><th scope="row">Thursday</th><td>Hours coming soon</td></tr><tr data-day="Friday"><th scope="row">Friday</th><td>Hours coming soon</td></tr><tr data-day="Saturday"><th scope="row">Saturday</th><td>Hours coming soon</td></tr><tr data-day="Sunday"><th scope="row">Sunday</th><td>Hours coming soon</td></tr></tbody></table></div>
-</div></section>
-</main>
-<div class="band" aria-hidden="true"></div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <h2>Apelu Island Cafe</h2>
-        <address>1710 E Little Creek Road #104<br>Norfolk, VA 23518</address>
-        <p><a href="tel:+17573386125">(757) 338-6125</a><br><a href="mailto:apeluisland@gmail.com">apeluisland@gmail.com</a></p>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero on-dark">
+      <div class="wrap hero-inner">
+        <div>
+          <h1>Talofa, Norfolk</h1>
+          <p class="hero-text">Talofa is hello in Samoan. Come say it back over specialty coffee, a tropical drink or breakfast at Apelu Island Cafe.</p>
+          <div class="button-row">
+            <a class="button button-light" href="menu.html">See the menu</a>
+            <a class="button button-outline" href="visit.html">Plan your visit</a>
+          </div>
+          <!-- EDIT: delete this line once the photos are your own -->
+          <p class="hero-note">Sample photos shown.</p>
+        </div>
+        <!-- Three photos set between pattern tiles -->
+        <div class="quilt">
+          <div class="quilt-tall"><img src="https://images.unsplash.com/photo-1592663527359-cf6642f54cff?w=640&amp;h=960&amp;fit=crop&amp;auto=format&amp;q=65" alt="Cream being poured into a glass of iced coffee" width="640" height="960" fetchpriority="high"></div>
+          <div class="tile-leaf tile-a"></div>
+          <div class="tile-peak tile-b"></div>
+          <div class="quilt-square"><img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=640&amp;h=640&amp;fit=crop&amp;auto=format&amp;q=65" alt="Iced mango drink with lime beside a sliced mango" width="640" height="640" fetchpriority="high"></div>
+          <div class="tile-diamond tile-c"></div>
+          <div class="tile-leaf tile-d"></div>
+          <div class="quilt-wide"><img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?w=640&amp;h=320&amp;fit=crop&amp;crop=bottom&amp;auto=format&amp;q=65" alt="A pile of golden croissants on a cafe counter" width="640" height="320" fetchpriority="high"></div>
+        </div>
       </div>
-      <nav aria-label="Footer"><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-      <div><h2>Follow</h2><ul><li class="pending" data-social="Instagram">Instagram (link coming soon)</li><li class="pending" data-social="Facebook">Facebook (link coming soon)</li><li class="pending" data-social="TikTok">TikTok (link coming soon)</li></ul></div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="section">
+      <div class="wrap intro">
+        <p>Apelu Island Cafe brings Samoan and Polynesian influences to a neighborhood coffee stop: specialty coffee and matcha, teas and tropical drinks, pastries and a proper breakfast.</p>
+        <dl class="quick-facts">
+          <div><dt>Where</dt><dd>1710 E Little Creek Road #104, Norfolk</dd></div>
+          <div><dt>When</dt><dd><a href="visit.html#hours">See our hours</a></dd></div>
+          <div><dt>Call</dt><dd><a href="tel:+17573386125">(757) 338-6125</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <!-- EDIT: replace each name, price, description and photo with real items.
+         Delete class="edit-me" to remove the dashed underline. -->
+    <section class="section section-sand">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Featured at the cafe</h2>
+          <p>Sample items. The cafe's own favorites will go here.</p>
+        </div>
+        <div class="featured">
+          <div class="featured-main">
+            <figure class="photo" data-sample><img src="https://images.unsplash.com/photo-1749280447307-31a68eb38673?w=1000&amp;h=800&amp;fit=crop&amp;auto=format&amp;q=65" alt="Layered iced matcha latte in a tall glass" width="1000" height="800" loading="lazy"></figure>
+            <div class="item-line"><h3><span class="edit-me">Featured drink name</span></h3><span class="price">$0.00</span></div>
+            <p class="item-text">Add a one-line description of what makes it special.</p>
+          </div>
+          <ul class="featured-list">
+          <li>
+            <figure class="photo" data-sample><img src="https://images.unsplash.com/photo-1618799805265-4f27cb61ede9?w=360&amp;h=360&amp;fit=crop&amp;auto=format&amp;q=65" alt="Iced citrus drink with an orange slice on a green table" width="360" height="360" loading="lazy"></figure>
+            <div>
+              <div class="item-line"><h3><span class="edit-me">Tropical drink name</span></h3><span class="price">$0.00</span></div>
+              <p class="item-text">Add a one-line description.</p>
+            </div>
+          </li>
+          <li>
+            <figure class="photo" data-sample><img src="https://images.unsplash.com/photo-1597528662465-55ece5734101?w=360&amp;h=360&amp;fit=crop&amp;auto=format&amp;q=65" alt="Chocolate pastries dusted with sugar beside a rolling pin" width="360" height="360" loading="lazy"></figure>
+            <div>
+              <div class="item-line"><h3><span class="edit-me">Pastry name</span></h3><span class="price">$0.00</span></div>
+              <p class="item-text">Add a one-line description.</p>
+            </div>
+          </li>
+          <li>
+            <figure class="photo" data-sample><img src="https://images.unsplash.com/photo-1771285119308-c1222ed84022?w=360&amp;h=360&amp;fit=crop&amp;auto=format&amp;q=65" alt="Croissant sandwich with scrambled egg and bacon" width="360" height="360" loading="lazy"></figure>
+            <div>
+              <div class="item-line"><h3><span class="edit-me">Breakfast item name</span></h3><span class="price">$0.00</span></div>
+              <p class="item-text">Add a one-line description.</p>
+            </div>
+          </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU CALL TO ACTION -->
+    <section class="section menu-call">
+      <div class="wrap menu-call-inner">
+        <div>
+          <h2>What are you in the mood for?</h2>
+          <p>Jump straight to a part of the menu, or browse the whole thing.</p>
+          <a class="button button-light" href="menu.html">See the full menu</a>
+        </div>
+        <ul>
+          <li><a href="menu.html#coffee">Coffee</a></li>
+          <li><a href="menu.html#specialty-lattes">Specialty lattes</a></li>
+          <li><a href="menu.html#matcha">Matcha</a></li>
+          <li><a href="menu.html#teas">Teas</a></li>
+          <li><a href="menu.html#tropical-drinks">Tropical drinks</a></li>
+          <li><a href="menu.html#pastries">Pastries</a></li>
+          <li><a href="menu.html#breakfast-and-food">Breakfast and food</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section">
+      <div class="wrap split">
+        <figure class="photo" data-sample><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=900&amp;h=1125&amp;fit=crop&amp;auto=format&amp;q=65" alt="Cafe counter with woven lamps and hanging plants" width="900" height="1125" loading="lazy"></figure>
+        <div class="prose">
+          <h2>Island influence, Norfolk address</h2>
+          <p>The cafe takes its inspiration from Samoa and the wider Polynesian islands, where sharing food and drink is a way of making people feel welcome.</p>
+          <p>That is the idea here too: good coffee, something fresh to eat, and time to enjoy both.</p>
+          <a class="button" href="about.html">About the cafe</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY PREVIEW -->
+    <section class="section section-sand">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>A look around</h2>
+          <a href="gallery.html">Open the gallery</a>
+        </div>
+        <div class="gallery-preview">
+          <figure class="photo" data-sample><img src="https://images.unsplash.com/photo-1558082206-1a725a3ea42c?w=900&amp;h=1000&amp;fit=crop&amp;auto=format&amp;q=65" alt="Cafe tables beside large windows and a leafy plant" width="900" height="1000" loading="lazy"></figure>
+          <figure class="photo" data-sample><img src="https://images.unsplash.com/photo-1702165640420-5a0b30699481?w=600&amp;h=500&amp;fit=crop&amp;auto=format&amp;q=65" alt="Latte with leaf-shaped foam art, seen from above" width="600" height="500" loading="lazy"></figure>
+          <figure class="photo" data-sample><img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?w=600&amp;h=500&amp;fit=crop&amp;auto=format&amp;q=65" alt="Two glasses of iced tea with fresh mint" width="600" height="500" loading="lazy"></figure>
+          <figure class="photo" data-sample><img src="https://images.unsplash.com/photo-1601985705806-5b9a71f6004f?w=1000&amp;h=500&amp;fit=crop&amp;auto=format&amp;q=65" alt="Potted plants on wooden stools in a sunny window" width="1000" height="500" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION AND CONTACT -->
+    <section class="section">
+      <div class="wrap visit-block">
+        <div>
+          <h2>Come and see us</h2>
+          <address>1710 E Little Creek Road #104<br>Norfolk, VA 23518</address>
+          <div class="button-row">
+            <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Apelu+Island+Cafe%2C+1710+E+Little+Creek+Road+%23104%2C+Norfolk%2C+VA+23518" target="_blank" rel="noopener">Get directions</a>
+            <a class="button button-outline" href="tel:+17573386125">Call the cafe</a>
+          </div>
+        </div>
+        <dl class="detail-list">
+          <div><dt>Phone</dt><dd><a href="tel:+17573386125">(757) 338-6125</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:apeluisland@gmail.com">apeluisland@gmail.com</a></dd></div>
+          <div><dt>Hours</dt><dd><a href="visit.html#hours">See our hours</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: the same on every page -->
+  <div class="pattern-band"></div>
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">Apelu Island Cafe</p>
+        <p>Coffee, tropical drinks and breakfast with Samoan and Polynesian influences.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="visit.html">Visit us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Find us</h2>
+        <address>
+          1710 E Little Creek Road #104<br>
+          Norfolk, VA 23518<br>
+          <a href="tel:+17573386125">(757) 338-6125</a><br>
+          <a href="mailto:apeluisland@gmail.com">apeluisland@gmail.com</a>
+        </address>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <!-- EDIT: social media. When you have the web address, replace a whole line with, for example:
+             <li><a href="https://www.instagram.com/YOUR-NAME">Instagram</a></li> -->
+        <ul>
+          <li><span class="edit-me">Instagram link to add</span></li>
+          <li><span class="edit-me">Facebook link to add</span></li>
+        </ul>
+      </div>
     </div>
-    <p class="legal">&copy; 2026 Apelu Island Cafe. Norfolk, Virginia.</p>
-  </div>
-</footer>
-<script src="site-config.js" defer></script>
-<script src="main.js" defer></script>
+    <p class="wrap footer-end">&copy; <span id="year">2026</span> Apelu Island Cafe</p>
+  </footer>
 </body>
 </html>
